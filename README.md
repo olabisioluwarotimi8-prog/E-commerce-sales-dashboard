@@ -1,5 +1,5 @@
 # E-Commerce Sales Performance Dashboard - Excel
-![E-commerce Dashboard](dashboard 2.png)
+![E-commerce Dashboard](dashboard2.png)
 Analysed e-commerce sales orders using Microsoft Excel to track product performance, revenue loss, payment methods, and monthly trends.
 
 ## Key Insights
